@@ -118,7 +118,7 @@ spring:
 
 ## See Also
 
-- [Komga Configuration options Documentation](https://komga.org/docs/installation/configuration.html)
+- [Komga Configuration options Documentation](https://komga.org/docs/installation/configuration/)
 - [Komga Social login Documentation](https://komga.org/docs/installation/oauth2/)
 
 [Authelia]: https://www.authelia.com

@@ -133,7 +133,7 @@ The name of the client under `micronaut.security.oauth2.clients` and the name of
 
 ## See Also
 
-- [AKHQ OIDC Authentication Documentation](https://akhq.io/docs/configuration/authentifications/oidc.html)
+- [AKHQ OIDC Authentication Documentation](https://akhq.io/docs/configuration/authentifications/oidc/)
 
 [Authelia]: https://www.authelia.com
 [AKHQ]: https://akhq.io/
