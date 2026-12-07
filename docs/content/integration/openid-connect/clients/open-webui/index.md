@@ -138,8 +138,8 @@ services:
 
 ## See Also
 
-- [Open WebUI OAuth Documentation](https://docs.openwebui.com/features/sso)
-- [Open WebUI OAuth Role Management](https://docs.openwebui.com/features/sso#oauth-role-management)
+- [Open WebUI OAuth Documentation](https://docs.openwebui.com/features/authentication-access/auth/sso/)
+- [Open WebUI OAuth Role Management](https://docs.openwebui.com/features/authentication-access/auth/sso/#oauth-role-management)
 
 [Authelia]: https://www.authelia.com
 [Open WebUI]: https://docs.openwebui.com/
